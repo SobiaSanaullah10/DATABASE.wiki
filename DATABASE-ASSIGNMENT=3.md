@@ -27,12 +27,12 @@
 ###4=Good bye DBAS.
 ###5=Flexible Data Model. 
 # ==Disadvantages of Non Relational Database=
-###=1=>Maturity. 
-###=2=> Support.
-###=3=>Analytics and business intelligence.
-###=4=> Administration .
-###=5=> Expertise
-###=6=> Conclusion.
+###=1=Maturity. 
+###=2= Support.
+###=3=Analytics and business intelligence.
+###=4= Administration .
+###=5= Expertise
+###=6= Conclusion.
 #  ============================
 #Q.3= Difference Between Relational Database and Non Relational Database?
 ## ANS====>DIFFERENCE==
