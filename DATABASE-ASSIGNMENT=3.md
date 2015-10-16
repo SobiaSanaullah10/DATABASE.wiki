@@ -1,3 +1,10 @@
+
+
+# ========SOBIA========
+# ========ROLL NO=35=====
+
+
+
 #Q.1== What is relational database?
 ##=== Defination of Relational Database.===
 ###  ANS===> A relational database is a collection of data items organized as a set of forally- described tables from which data can be accessed or reassembled in my different ways without having to recorganized  the database tables.                  The relational database was invented by E.F codd at IBM 1970...
