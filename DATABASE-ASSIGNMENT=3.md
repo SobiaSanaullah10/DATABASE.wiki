@@ -42,7 +42,8 @@
 ###=6= Conclusioit .
 #  ============================
 #Q.3= Difference Between SQL AND NON SQL.?
-## ANS====>DIFFERENCE==
+## ANS ====>DIFFERENCE==
+
 ### =*=SQL databases are table based and non SQL are document based.Key-value pairs, graph-database,or wide column store.
 ### =*= SQL database are predefined schema and NON SQL are dynamic schema for unstructured data.
 ###=*=SQL databases are vertically and NON SQL databases are horizantal scalable.
