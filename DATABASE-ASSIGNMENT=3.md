@@ -33,9 +33,9 @@ Q.2====What is Non Relational Database?=======
 ###=4= Administration .
 ###=5= Expertise
 ###=6= Conclusion.
-#  ======================================
+#  ============================
 #Q.3= Difference Between Relational Database and Non Relational Database?
 ## ANS=DIFFERENCE==
 ### Relational database have a mathematical basis (set theory, relational theory) which are distilled into SQL.SQL stand for Stuctured Query Language.
 
-### No SQL may form (document-based, graph-based, object-based,key-value,store etc ) may or may not be based on single underpining mathematical theory. 
+### No SQL may form (document-based, graph-based, object-based,key-value,store etc ) may or may not be based on single underpining mathematical theory.. 
