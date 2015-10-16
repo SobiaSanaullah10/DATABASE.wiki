@@ -42,4 +42,4 @@
 ###=*= SQL  databases are scaled by increasing the horse-power of hardware and NON SQL database are scaled by increasing the database server in the pool of resources to reduce the lood. 
 ###=*= SQL databases used (Structured Query Language )for defining and manipulating the data which is very powerful.In NON SQL databases,quires are focused on collection of documents.Sometime it is also called as UN QL (Unstructured Qyery Language).
 ###=*=SQL examples=MYSQL, Oracle,  Postgres, AND NON SQL examples=MongoDB, BigTable,Redis
-=====================================================================================
+# =====================================================================================
