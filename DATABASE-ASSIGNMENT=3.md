@@ -16,7 +16,7 @@
 ###=3=Slow extraction of meaning from data. 
 
 #                               ============================== 
-Q.2====What is Non Relational Database?=======
+# Q.2====What is Non Relational Database?=======
 ##=== Defination of Non Relational Database.===
 ### ANS=A non relational database is a database that does not incorporate the table/key model that reational database management system (RDBMS)promote.These kind of databases require data manipulation technique and process designed to prove solution to big data problems that big companies face.The most popular emerging non relational database is called Non SQL.
 
