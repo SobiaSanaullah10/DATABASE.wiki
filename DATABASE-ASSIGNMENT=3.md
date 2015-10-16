@@ -1,8 +1,8 @@
 
 
-# ========SOBIA========
-# ========ROLL NO=35=====
-
+#     NAME======>>>  SOBIA====
+#     ROLL NO====>>>>>35=====
+#     DATABASE ASSIGNMENT===>>3
 
 
 #Q.1== What is relational database?
