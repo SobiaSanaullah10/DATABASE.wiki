@@ -1,6 +1,6 @@
-#.... NAME..........>>>>>SOBIA
-#ROLL NO #....>>>>>35
-#
+#.... NAME..........>>>>>SOBIA...
+#....ROLL NO #....>>>>>35...
+#...DATABASE ASSIGNMENT... 
 # Q.1=    What is DDL?
 ##  Definition  of DDL.
 ### DDL stand for data define language .DDL is a standard for commands that define different structures in a database. DDL statement are used to define the database structure or schema .
