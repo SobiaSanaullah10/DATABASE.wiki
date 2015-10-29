@@ -23,3 +23,9 @@
 ### 6=CALL=(Call a PL/SQL or Java subprogram.)
 ### 7=EXPLAIN=(Explain access path to data.)
 ### 8=LOCK TABLE=(Control concurrency.)
+
+
+# Difference between DDL and DML.
+### DDL==DDL is a computer language used to define data structures as its namesake suggest.It first appearance in the CODASYL database model.
+### DML==DML is a family of computer languages.They are used by computer programs and or database, users to manipulate data in a database-that is insert , delete and update data in the database. 
+### ### ### ### 
