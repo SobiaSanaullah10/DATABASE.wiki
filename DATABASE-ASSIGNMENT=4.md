@@ -32,3 +32,16 @@
 ### * DML===DML are quite various.They have different functions and capabilities between database vendor. 
 ### * DDL===DDL is a computer language used specifically to define data structure.   
 ### * DML===DML is a grouping of computer languages used by computer program to manipulated data in adatabase.
+## =================================================
+# Difference between char and varcha.?
+### *===Char is used to store character string value of fixed length. 
+### *===Varchar is used to store variable length alphanumeric data.
+### *===Char is maximim no of characters the data type can hold is 255 character. 
+### *===Varchar has maximum data type can hold is up to pre-MySQL 5.03::255 characters.In MySQL 5.0.3+::65,535characters shared for the new.
+### *=== Char is 50% faster than vachar.  
+###*===Varchar  is slower than Char.
+### *===Char uses statuc memory allocation .
+### *===Varchar uses dynamic memory allocation.
+
+
+ ### ### ### ### ### ### ### ### 
