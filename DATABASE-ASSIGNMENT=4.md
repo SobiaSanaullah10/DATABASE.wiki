@@ -26,6 +26,9 @@
 
 
 # Difference between DDL and DML.
-### DDL==DDL is a computer language used to define data structures as its namesake suggest.It first appearance in the CODASYL database model.
-### DML==DML is a family of computer languages.They are used by computer programs and or database, users to manipulate data in a database-that is insert , delete and update data in the database. 
-### ### ### ### 
+### DDL===DDL is a computer language used to define data structures as its namesake suggest.It first appearance in the CODASYL database model.
+### DML===DML is a family of computer languages.They are used by computer programs and or database, users to manipulate data in a database-that is insert , delete and update data in the database. 
+###DDL===The DDL is used mainly to create -that is to make a new database,table,indes,or stored query. 
+###DML===DML are quite various.They have different functions and capabilities between database vendor. 
+###DDL===DDL is a computer language used specifically to define data structure.   
+### DML===DML is a grouping of computer languages used by computer program to manipulated data in adatabase.
