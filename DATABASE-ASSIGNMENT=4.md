@@ -32,7 +32,7 @@
 ### * DML===DML are quite various.They have different functions and capabilities between database vendor. 
 ### * DDL===DDL is a computer language used specifically to define data structure.   
 ### * DML===DML is a grouping of computer languages used by computer program to manipulated data in adatabase.
-## =================================================
+## =======================================
 # Difference between char and varcha.?
 ### *===Char is used to store character string value of fixed length. 
 ### *===Varchar is used to store variable length alphanumeric data.
@@ -42,4 +42,4 @@
 ###*===Varchar  is slower than Char.
 ### *===Char uses statuc memory allocation .
 ### *===Varchar uses dynamic memory allocation.
-# ===========================================================
+# ============================================================
