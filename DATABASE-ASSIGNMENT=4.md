@@ -42,6 +42,4 @@
 ###*===Varchar  is slower than Char.
 ### *===Char uses statuc memory allocation .
 ### *===Varchar uses dynamic memory allocation.
-
-
- ### ### ### ### ### ### ### ### 
+# ===========================================================
