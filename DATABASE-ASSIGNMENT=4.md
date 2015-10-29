@@ -3,7 +3,6 @@
 #
 # Q.1=    What is DDL?
 ##  Definition  of DDL.
-### Ans=
 ### DDL stand for data define language .DDL is a standard for commands that define different structures in a database. DDL statement are used to define the database structure or schema .
 ## EXAMPLE...
 ### 1=ALTER=(Alter the structure of the database.)
@@ -12,6 +11,15 @@
 ### 4=TRUNCATE=(Removed all records from a table,including all spaces allocated for the records are removed.)
 ### 5=COMMENT=(Add comment to the data dictionary.)
 ### 6=RENAME=(Rename an object.)
-# Q.2=What is  
-
-### ### ### ### 
+# Q.2=What is  DML?
+## Defination of DML...
+###                      DML stand for data manipulation language .DML is afamily of syntax elements similar to a computer programming language used for selecting,inserting,deleting and updating data in a database.Performing read only queries of data is sometime also consider a component of DML.DML statement are used for managing data within schema object.
+# EXAMPLE..  
+### 1=SELECT=(Retrive data from a database.)
+### 2=INSERT=(Insert data into a table.)
+### 3=UPDATE=(Update existing data within a table.)
+### 4=DELETE=(Delete all the records from a table,the space for the records remain. )
+### 5=MERG=UPSERT =(Insert or update.)
+### 6=CALL=(Call a PL/SQL or Java subprogram.)
+### 7=EXPLAIN=(Explain access path to data.)
+### 8=LOCK TABLE=(Control concurrency.)
